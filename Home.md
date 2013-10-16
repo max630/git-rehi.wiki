@@ -1,0 +1,1 @@
+Welcome to the git-rebase2 wiki!
