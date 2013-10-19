@@ -16,7 +16,7 @@ Both of these features pushed to different merge-requests in collaboration repos
      \
       +->D
 
-But I really need these features for my work, so before they are accepted, I merge them temporarily and continue on:
+But I really would like to have these features in my personal master before they are accepted, so before that, I merge them temporarily and continue on:
 
     A->B->C->E
      \      /
