@@ -51,7 +51,7 @@ it will propose following TODO:
     pick G
     pick H
 
-Now I move the `pick G` to the line before `merge` and save the TODO. After the rebase 2 completed, resulting history will be:
+Now I move the `pick G` to the line before `merge` and save the TODO. After the rebase2 completed, resulting history will be:
 
     A->B->C----->E'->F'->H'
      \          /
@@ -72,7 +72,7 @@ TODO will be:
     pick F'
     pick H'
 
-move the `pick F'` before the merge, save, wait till rebase2 finishes it job:
+move the `pick F'` before the merge, save, wait till rebase2 finishes its job:
 
     A->B->C->F''->E''->H''
      \           /
