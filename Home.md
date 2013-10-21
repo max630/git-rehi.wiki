@@ -1,1 +1,1 @@
-Welcome to the git-rebase2 wiki!
+* [Merge Case](Merge-Case) - practical case where the git-rebase2 can be useful
