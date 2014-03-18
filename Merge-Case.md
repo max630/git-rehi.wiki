@@ -59,7 +59,7 @@ Now I move the `pick G` to the line before `merge` and save the TODO. After the 
 
 Then move the commit F:
 
-    git rebase2 -i --through B A
+    git rebase2 -i A ..B..
 
 TODO will be:
 
