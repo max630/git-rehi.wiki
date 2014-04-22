@@ -44,9 +44,7 @@ it will propose the following TODO:
 
     pick A
     pick D
-    merge C HEAD
-    <merge message>
-    .
+    merge -c E C,HEAD
     pick F
     pick G
     pick H
@@ -66,9 +64,7 @@ TODO will be:
     pick A
     pick B
     pick C
-    merge HEAD G'
-    <merge message>
-    .
+    merge -c E' HEAD,G'
     pick F'
     pick H'
 
