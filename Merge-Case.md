@@ -34,13 +34,13 @@ Now I would like to distribute commits to their features, and update the merge-r
      \         /
       +->D->G-+
 
-So, the rebase2 is the tool which is supposed to make the process easier. Unfortunately, before inner merges handling is implemented, still 2 run of the rebase2 are required.
+So, the rebase2 is the tool which is supposed to make the process easier. Unfortunately, before inner merges handling is implemented, still 2 runs of the rebase2 are required.
 
 First move the commit G:
 
     git rebase2 -i A
 
-it will propose following TODO:
+it will propose the following TODO:
 
     pick A
     pick D
