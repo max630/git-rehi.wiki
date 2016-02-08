@@ -34,11 +34,11 @@ Now I would like to distribute commits to their features, and update the merge-r
      \         /
       +->D->G-+
 
-So, the rebase2 is the tool which is supposed to make the process easier. Unfortunately, before inner merges handling is implemented, still 2 runs of the rebase2 are required.
+So, the `rehi` is the tool which is supposed to make the process easier. Unfortunately, before inner merges handling is implemented, still 2 runs of the `rehi` are required.
 
 First move the commit G:
 
-    git rebase2 -i A
+    git rehi -i A
 
 it will propose the following TODO:
 
@@ -49,7 +49,7 @@ it will propose the following TODO:
     pick G
     pick H
 
-Now I move the `pick G` to the line before `merge` and save the TODO. After the rebase2 completed, resulting history will be:
+Now I move the `pick G` to the line before `merge` and save the TODO. After the `rehi` completed, resulting history will be:
 
     A->B->C----->E'->F'->H'
      \          /
@@ -57,7 +57,7 @@ Now I move the `pick G` to the line before `merge` and save the TODO. After the 
 
 Then move the commit F:
 
-    git rebase2 -i A ..B..
+    git rehi -i A ..B..
 
 TODO will be:
 
@@ -68,7 +68,7 @@ TODO will be:
     pick F'
     pick H'
 
-move the `pick F'` before the merge, save, wait till rebase2 finishes its job:
+move the `pick F'` before the merge, save, wait till `rehi` finishes its job:
 
     A->B->C->F''->E''->H''
      \           /
